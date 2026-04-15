@@ -1,2 +1,2 @@
 # Trying-using-Github
-Just trying to learn new things with GitHub
+Just trying to learn some new things with GitHub.
